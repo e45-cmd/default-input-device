@@ -1,0 +1,5 @@
+.build/
+.swiftpm/
+*.dmg
+Default Input Device.app/
+.DS_Store
